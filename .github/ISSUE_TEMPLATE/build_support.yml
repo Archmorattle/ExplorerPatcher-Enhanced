@@ -1,0 +1,31 @@
+name: New build support
+description: Windows build number not yet supported
+title: "[Build] <build number>"
+labels: ["build-compat"]
+body:
+  - type: input
+    id: build
+    attributes:
+      label: Windows build (full `winver` string)
+    validations:
+      required: true
+  - type: input
+    id: ring
+    attributes:
+      label: Update ring (retail / release preview / insider)
+    validations:
+      required: true
+  - type: checkboxes
+    id: tested
+    attributes:
+      label: What did you test on this build?
+      options:
+        - label: Taskbar
+        - label: Start menu
+        - label: Alt+Tab
+        - label: Tray
+        - label: /restore works
+  - type: textarea
+    id: notes
+    attributes:
+      label: Behaviours that changed
