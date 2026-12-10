@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General help / preset sharing
+    url: https://github.com/OWNER/ExplorerPatcher-Enhanced/discussions
+    about: Layout ideas, preset exchange, build advice.
+  - name: Upstream ExplorerPatcher
+    url: https://github.com/valinet/ExplorerPatcher/issues
+    about: Hook bugs that reproduce on vanilla 26100.6.
