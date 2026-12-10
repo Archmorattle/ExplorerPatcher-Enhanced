@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0f14"/>
+      <stop offset="0.5" stop-color="#161a24"/>
+      <stop offset="1" stop-color="#0a0c11"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#94a3b8"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.79" cy="0.28" r="0.55">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <g stroke="#232a38" opacity="0.7">
+    <path d="M0 84H1280M0 168H1280M0 252H1280"/>
+    <path d="M180 0V320M460 0V320M740 0V320M1020 0V320"/>
+  </g>
+  <g transform="translate(80 98)">
+    <rect width="72" height="72" rx="18" fill="url(#accent)"/>
+    <rect x="16" y="24" width="40" height="10" rx="3" fill="#fff" opacity="0.95"/>
+    <rect x="16" y="40" width="22" height="10" rx="3" fill="#fff" opacity="0.7"/>
+    <rect x="42" y="40" width="14" height="10" rx="3" fill="#fff" opacity="0.5"/>
+    <path d="M20 58h32" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <text x="176" y="140" fill="#eef2f8" font-size="50" font-weight="800" letter-spacing="-1">ExplorerPatcher</text>
+  <text x="178" y="186" fill="#93c5fd" font-size="30" font-weight="700">ENHANCED</text>
+  <text x="178" y="228" fill="#98a5b8" font-size="21">A taskbar you can shape. GUI over the INI, presets, one-click rollback, crash guard.</text>
+  <g transform="translate(1000 110)">
+    <rect width="200" height="44" rx="22" fill="#131824" stroke="#2b3648"/>
+    <circle cx="26" cy="22" r="7" fill="#60a5fa"/>
+    <text x="46" y="29" fill="#cddcf5" font-size="16" font-weight="600">26100.7 · Win 11</text>
+  </g>
+</svg>
