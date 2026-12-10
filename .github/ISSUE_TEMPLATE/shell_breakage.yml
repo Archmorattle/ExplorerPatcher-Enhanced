@@ -1,0 +1,42 @@
+name: Taskbar / shell breakage
+description: A preset or setting broke Explorer
+title: "[Shell] "
+labels: ["bug", "shell"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Attach the preset file (`%APPDATA%\ExplorerPatcher\presets\…json`). Recovery: `ep_setup.exe /restore`.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: 26100.7
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Windows build (winver)
+    validations:
+      required: true
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: Symptom
+      options: [Black desktop, Taskbar flicker, Start will not open, Alt+Tab broken, Tray gone, Explorer restart loop]
+    validations:
+      required: true
+  - type: textarea
+    id: preset
+    attributes:
+      label: Preset JSON
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and what was applied before
+    validations:
+      required: true
