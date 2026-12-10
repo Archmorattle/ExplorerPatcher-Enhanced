@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="580" rx="12" fill="#0c0f15"/>
+  <rect x="0.5" y="0.5" width="959" height="579" rx="12" fill="none" stroke="#242d3d"/>
+  <rect width="960" height="42" rx="12" fill="#121722"/>
+  <rect y="30" width="960" height="12" fill="#121722"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="96" y="27" fill="#8695ad" font-size="13">Updates — channel: stable</text>
+  <rect x="24" y="66" width="912" height="490" rx="10" fill="#101520"/>
+  <text x="48" y="102" fill="#e8eef8" font-size="19" font-weight="700">Update channel</text>
+  <text x="48" y="124" fill="#7d8ba3" font-size="12">Windows feature updates break shell hooks. Choose how eagerly this build follows them.</text>
+  <g font-size="12">
+    <rect x="48" y="146" width="864" height="66" rx="9" fill="#172033" stroke="#2b3648"/>
+    <circle cx="74" cy="179" r="7" fill="#60a5fa"/>
+    <text x="92" y="172" fill="#e8eef8" font-weight="600">Stable</text>
+    <text x="92" y="192" fill="#6d7c94" font-size="11">Tagged builds after 7 days of reports · recommended</text>
+    <rect x="48" y="222" width="864" height="66" rx="9" fill="#141b28" stroke="#242d3d"/>
+    <circle cx="74" cy="255" r="7" fill="#2b3648"/>
+    <text x="92" y="248" fill="#dce6f5" font-weight="600">Preview</text>
+    <text x="92" y="268" fill="#6d7c94" font-size="11">Builds for new Windows build numbers, sometimes daily</text>
+    <rect x="48" y="298" width="864" height="66" rx="9" fill="#141b28" stroke="#242d3d"/>
+    <circle cx="74" cy="331" r="7" fill="#2b3648"/>
+    <text x="92" y="324" fill="#dce6f5" font-weight="600">Pinned build</text>
+    <text x="92" y="344" fill="#6d7c94" font-size="11">Never move — good for a fleet or a validated workstation</text>
+  </g>
+  <rect x="48" y="380" width="430" height="120" rx="9" fill="#0d131e" stroke="#242d3d"/>
+  <text x="66" y="404" fill="#5b6b83" font-size="10" font-weight="700" letter-spacing="1.2">COMPATIBILITY SIGNAL</text>
+  <text x="66" y="428" fill="#dce6f5" font-size="11.5">`winver` build: 26100.2314 · supported</text>
+  <text x="66" y="450" fill="#7d8ba3" font-size="11">Shell hook version matches this build</text>
+  <text x="66" y="472" fill="#4ade80" font-size="11">No pending feature update detected</text>
+  <text x="66" y="490" fill="#6d7c94" font-size="10.5">Checked 6 min ago</text>
+  <rect x="492" y="380" width="420" height="120" rx="9" fill="#0d131e" stroke="#242d3d"/>
+  <text x="510" y="404" fill="#5b6b83" font-size="10" font-weight="700" letter-spacing="1.2">RECOVERY</text>
+  <text x="510" y="428" fill="#dce6f5" font-size="11.5">Two ways back, both one command</text>
+  <text x="510" y="450" fill="#7d8ba3" font-size="11">`/restore` unloads · `/safe` boots unpatched once</text>
+  <text x="510" y="472" fill="#7d8ba3" font-size="11">Both stay available if Explorer will not start</text>
+  <rect x="510" y="480" width="120" height="24" rx="6" fill="#1b2434" stroke="#2b3648"/>
+  <text x="526" y="496" fill="#b6c6db" font-size="11">Copy commands</text>
+  <text x="48" y="536" fill="#6d7c94" font-size="11">Updates are downloaded in the background, applied on sign-out</text>
+</svg>
