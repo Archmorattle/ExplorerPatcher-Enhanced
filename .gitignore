@@ -1,0 +1,18 @@
+x64/
+Release/
+Debug/
+*.user
+*.suo
+.vs/
+packages/
+
+# Local runtime
+ep_settings.ini
+ep_settings.ini.bak-*
+presets-local/
+*.log
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
