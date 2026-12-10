@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest a setting, preset or recovery improvement
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What still needs an INI edit or a registry walk?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed setting / behaviour
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Taskbar, Start, Alt+Tab, Tray, Presets, Recovery, Updates, Settings UI]
+    validations:
+      required: true
+  - type: textarea
+    id: recovery
+    attributes:
+      label: How would this fail, and how would you get back?
